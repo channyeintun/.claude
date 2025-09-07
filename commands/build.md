@@ -1,0 +1,1 @@
+Run `npm run build` to catch build errors and fix them.

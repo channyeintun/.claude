@@ -1,0 +1,1 @@
+Run `npm run lint` to catch lint errors and fix them.
